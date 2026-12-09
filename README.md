@@ -4,7 +4,10 @@ A lightweight Python-based tool that analyzes `.eml` files to identify common ph
 
 Built as a hands-on cybersecurity project to explore email security, phishing detection, and defensive security techniques.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Domain-Cybersecurity-2E8B57?style=for-the-badge](https://img.shields.io/badge/Domain-Cybersecurity-2E8B57?style=for-the-badge)" alt="Cybersecurity">   \<img src="[https://img.shields.io/badge/Focus-Email%20Security-DC3545?style=for-the-badge](https://img.shields.io/badge/Focus-Email%20Security-DC3545?style=for-the-badge)" alt="Email Security">   \<img src="[https://img.shields.io/badge/License-MIT-blue?style=for-the-badge](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)" alt="MIT License"> \</p>
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-red)
+![Email Security](https://img.shields.io/badge/Focus-Email%20Security-orange)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
 ---
 
@@ -181,14 +184,15 @@ These results demonstrate how different combinations of suspicious indicators af
 
 ### Terminal Analysis
 
-The analyzer displays email details, detected indicators, and the final risk score directly in the terminal.
+The analyzer displays email details, detected phishing indicators, and the final risk score directly in the terminal.
 
-
+![Terminal Analysis](./screenshot.png)
 
 ### HTML Analysis Report
 
-Each analysis can also generate an HTML report with a structured breakdown of the findings and risk score.
+Each analysis generates an HTML report with a structured breakdown of suspicious indicators and the overall risk score.
 
+![HTML Analysis Report](./report.png)
 
 
 ## Project Structure
