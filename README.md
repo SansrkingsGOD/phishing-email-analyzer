@@ -251,9 +251,3 @@ Potential improvements for future versions include:
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
-
-\<p align="center">
-&#x20; \<b>Built with Python | Cybersecurity | Email Security\</b>
-&#x20; \<br>
-&#x20; A practical step towards understanding phishing detection and defensive security.
-\</p>
