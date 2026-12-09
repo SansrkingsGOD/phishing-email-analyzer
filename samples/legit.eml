@@ -1,0 +1,37 @@
+From: Newsletter <news@trusted-company.example>
+To: user@example.com
+Subject: Your monthly update
+Date: Tue, 08 Dec 2026 09:00:00 +0000
+Message-ID: <n001@trusted-company.example>
+Received: from mail.trusted-company.example (192.0.2.10) by mx.example.com;
+ Tue, 08 Dec 2026 09:00:00 +0000
+Authentication-Results: mx.example.com; spf=pass
+ smtp.mailfrom=trusted-company.example; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5611361527332013633=="
+
+--===============5611361527332013633==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Here is your monthly update: https://trusted-company.example/news
+
+--===============5611361527332013633==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+<!DOCTYPE html>
+<html>
+<body>
+    <p>Here is your monthly update.</p>
+    <p>
+        <a href="https://trusted-company.example/news">
+            Read more
+        </a>
+    </p>
+</body>
+</html>
+
+--===============5611361527332013633==--
